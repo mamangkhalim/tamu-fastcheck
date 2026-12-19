@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?mso-application progid="Excel.Sheet"?>
+<Workbook xmlns="urn:schemas-microsoft-com:office:spreadsheet"
+ xmlns:ss="urn:schemas-microsoft-com:office:spreadsheet">
+ <Styles>
+  <Style ss:ID="hdr">
+   <Font ss:Bold="1" ss:Color="#FFFFFF"/>
+   <Interior ss:Color="#0F172A" ss:Pattern="Solid"/>
+  </Style>
+ </Styles>
+ <Worksheet ss:Name="Daftar_Tamu">
+  <Table>
+   <Column ss:Width="180"/>
+   <Column ss:Width="170"/>
+   <Column ss:Width="90"/>
+   <Column ss:Width="90"/>
+   <Column ss:Width="95"/>
+   <Column ss:Width="160"/>
+   <Row>
+    <Cell ss:StyleID="hdr"><Data ss:Type="String">Nama</Data></Cell>
+    <Cell ss:StyleID="hdr"><Data ss:Type="String">Instansi</Data></Cell>
+    <Cell ss:StyleID="hdr"><Data ss:Type="String">Kategori</Data></Cell>
+    <Cell ss:StyleID="hdr"><Data ss:Type="String">Meja</Data></Cell>
+    <Cell ss:StyleID="hdr"><Data ss:Type="String">Kode</Data></Cell>
+    <Cell ss:StyleID="hdr"><Data ss:Type="String">Catatan</Data></Cell>
+   </Row>
+   <Row>
+    <Cell><Data ss:Type="String">Dr. Hendra Kusuma</Data></Cell>
+    <Cell><Data ss:Type="String">Kementerian Komunikasi</Data></Cell>
+    <Cell><Data ss:Type="String">VIP</Data></Cell>
+    <Cell><Data ss:Type="String">VIP-A1</Data></Cell>
+    <Cell><Data ss:Type="String">EVT-001</Data></Cell>
+    <Cell><Data ss:Type="String">Tamu Kehormatan</Data></Cell>
+   </Row>
+   <Row>
+    <Cell><Data ss:Type="String">Rina Permatasari</Data></Cell>
+    <Cell><Data ss:Type="String">Nusantara AI Lab</Data></Cell>
+    <Cell><Data ss:Type="String">SPEAKER</Data></Cell>
+    <Cell><Data ss:Type="String">VIP-A2</Data></Cell>
+    <Cell><Data ss:Type="String">EVT-002</Data></Cell>
+    <Cell><Data ss:Type="String">Keynote Sesi 1</Data></Cell>
+   </Row>
+   <Row>
+    <Cell><Data ss:Type="String">Dimas Pratama</Data></Cell>
+    <Cell><Data ss:Type="String">PT Sinar Media</Data></Cell>
+    <Cell><Data ss:Type="String">REGULER</Data></Cell>
+    <Cell><Data ss:Type="String">B-12</Data></Cell>
+    <Cell><Data ss:Type="String">EVT-003</Data></Cell>
+    <Cell><Data ss:Type="String"></Data></Cell>
+   </Row>
+  </Table>
+ </Worksheet>
+</Workbook>
